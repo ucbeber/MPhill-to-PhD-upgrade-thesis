@@ -1,0 +1,187 @@
+LOCUS       TU2_8_c3                3918 bp ds-DNA     circular     26-AUG-2025
+DEFINITION  TU2_8_c3.
+ACCESSION   TU2_8_c3
+VERSION     TU2_8_c3
+COMMENT     Imported using the Genbank importer. File name:
+            C8JWGC_3_TU2_8_c3.gbk Annotated with pLannotate v1.2.2
+FEATURES             Location/Qualifiers
+     rep_origin      1..589
+                     /label="ori"
+                     /note="pLannotate"
+                     /database="snapgene"
+                     /identity="99.8"
+                     /match_length="100.0"
+                     /fragment="False"
+                     /other="rep_origin"
+                     /description="high-copy-number ColE1/pMB1/pBR322/pUC originof replication "
+     terminator      complement(724..751)
+                     /label="rrnB T2 terminator"
+                     /note="pLannotate"
+                     /database="snapgene"
+                     /identity="100.0"
+                     /match_length="100.0"
+                     /fragment="False"
+                     /other="terminator"
+                     /description="transcription terminator T2 from the E. colirrnB gene"
+     terminator      883..926
+                     /label="rrnB T1 terminator"
+                     /note="pLannotate"
+                     /database="snapgene"
+                     /identity="100.0"
+                     /match_length="100.0"
+                     /fragment="False"
+                     /other="terminator"
+                     /description="Escherichia coli rrnB; transcriptionterminator T1 from the E. coli rrnB gene"
+     protein_bind    complement(1016..1139)
+                     /label="attR4"
+                     /note="pLannotate"
+                     /database="snapgene"
+                     /identity="100.0"
+                     /match_length="99.2"
+                     /fragment="False"
+                     /other="protein_bind"
+                     /description="mutant version of attR; recombination sitefor the Gateway® LR reaction LR Clonase™"
+     CDS             1361..1678
+                     /label="IGLC2_HUMAN"
+                     /note="pLannotate"
+                     /database="swissprot"
+                     /identity="100.0"
+                     /match_length="100.0"
+                     /fragment="False"
+                     /other="CDS"
+                     /description="Protein evidence at protein level: Swiss-Protprotein existence level 1. Constant region ofimmunoglobulin light chains. Immunoglobulins, also known asantibodies, are membrane-bound or secreted glycoproteinsproduced by B lymphocytes. In the recognition phase ofhumoral immunity, the membrane-bound immunoglobulins serveas receptors which, upon binding of a specific antigen,trigger the clonal expansion and differentiation of Blymphocytes into immunoglobulins-secreting plasma cells.Secreted immunoglobulins mediate the effector phase ofhumoral immunity, which results in the elimination of boundantigens (PubMed:20176268, PubMed:22158414). The antigenbinding site is formed by the variable domain of one heavychain, together with that of its associated light chain.Thus, each immunoglobulin has two antigen binding siteswith remarkable affinity for a particular antigen. Thevariable domains are assembled by a process called V-(D)-Jrearrangement and can then be subjected to somatichypermutations which, after exposure to antigen andselection, allow affinity maturation for a particularantigen (PubMed:17576170, PubMed:20176268). From Homosapiens (Human)."
+                     /translation="GQPKAAPSVTLFPPSSEELQANKATLVCLISDFYPGAVTVAWKADSSPVKAGVETTTPSKQSNNKYAASSYLSLTPEQWKSHRSYSCQVTHEGSTVEKTVAPTECS"
+     CDS             1695..1778
+                     /label="large T antigen (fragment)"
+                     /note="pLannotate"
+                     /database="snapgene"
+                     /identity="100.0"
+                     /match_length="3.9"
+                     /fragment="True"
+                     /other="CDS"
+                     /description="large T antigen from SV40 (simian virus 40)"
+                     /translation="DHNQPYHICRGFTCFKKPPTPPPEPET*"
+     polyA_signal    1801..1922
+                     /label="SV40 poly(A) signal"
+                     /note="pLannotate"
+                     /database="snapgene"
+                     /identity="100.0"
+                     /match_length="100.0"
+                     /fragment="False"
+                     /other="polyA_signal"
+                     /description="SV40 polyadenylation signal"
+     enhancer        1939..2318
+                     /label="CMV enhancer"
+                     /note="pLannotate"
+                     /database="snapgene"
+                     /identity="99.5"
+                     /match_length="100.0"
+                     /fragment="False"
+                     /other="enhancer"
+                     /description="human cytomegalovirus immediate earlyenhancer"
+     promoter        2320..2519
+                     /label="CMV promoter"
+                     /note="pLannotate"
+                     /database="snapgene"
+                     /identity="100.0"
+                     /match_length="100.0"
+                     /fragment="False"
+                     /other="promoter"
+                     /description="human cytomegalovirus (CMV) immediate earlypromoter"
+     CDS             2599..2670
+                     /label="PDIA3_MOUSE (fragment)"
+                     /note="pLannotate"
+                     /database="swissprot"
+                     /identity="100.0"
+                     /match_length="4.8"
+                     /fragment="True"
+                     /other="CDS"
+                     /description="Protein evidence at protein level: Swiss-Protprotein existence level 1. Protein disulfide isomerase thatcatalyzes the formation, isomerization, and reduction oroxidation of disulfide bonds in client proteins andfunctions as a protein folding chaperone. Core component ofthe major histocompatibility complex class I (MHC I)peptide loading complex where it functions as an essentialfolding chaperone for TAPBP. Through TAPBP, assists thedynamic assembly of the MHC I complex with high affinityantigens in the endoplasmic reticulum. Therefore, plays acrucial role in the presentation of antigens to cytotoxic Tcells in adaptive immunity. From Mus musculus (Mouse)."
+                     /translation="MRFSCLALLPGVALLLASARLAAA"
+     protein_bind    2696..2819
+                     /label="attR3"
+                     /note="pLannotate"
+                     /database="snapgene"
+                     /identity="100.0"
+                     /match_length="100.0"
+                     /fragment="False"
+                     /other="protein_bind"
+                     /description="mutant version of attR; recombination sitefor the Gateway® LR reaction LR Clonase™"
+     CDS             2967..3776
+                     /label="KanR"
+                     /note="pLannotate"
+                     /database="snapgene"
+                     /identity="99.9"
+                     /match_length="100.0"
+                     /fragment="False"
+                     /other="CDS"
+                     /description="aminoglycoside phosphotransferase;aph(3')-Ia; confers resistance to kanamycin in bacteria orG418 (Geneticin®) in eukaryotes"
+                     /translation="MSHIQRETSRPRLNSNMDADLYGYKWARDNVGQSGATIYRLYGKPDAPELFLKHGKGSVANDVTDEMVRLNWLTEFMPLPTIKHFIRTPDDAWLLTTAIPGKTAFQVLEEYPDSGENIVDALAVFLRRLHSIPVCNCPFNSDRVFRLAQAQSRMNNGLVDASDFDDERNGWPVEQVWKEMHKLLPFSPDSVVTHGDFSLDNLIFDEGKLIGCIDVGRVGIADRYQDLAILWNCLGEFSPSLQKRLFQKYGIDNPDMNKLQFHLMLDEFF*"
+ORIGIN
+        1 ttgagatcct ttttttctgc gcgtaatctg ctgcttgcaa acaaaaaaac caccgctacc
+       61 agcggtggtt tgtttgccgg atcaagagct accaactctt tttccgaagg taactggctt
+      121 cagcagagcg cagataccaa atactgttct tctagtgtag ccgtagttag gccaccactt
+      181 caagaactct gtagcaccgc ctacatacct cgctctgcta atcctgttac cagtggctgc
+      241 tgccagtggc gataagtcgt gtcttaccgg gttggactca agacgatagt taccggataa
+      301 ggcgcagcgg tcgggctgaa cggggggttc gtgcacacag cccagcttgg agcgaacgac
+      361 ctacaccgaa ctgagatacc tacagcgtga gctatgagaa agcgccacgc ttcccgaagg
+      421 gagaaaggcg gacaggtatc cggtaagcgg cagggtcgga acaggagagc gcacgaggga
+      481 gcttccaggg ggaaacgcct ggtatcttta tagtcctgtc gggtttcgcc acctctgact
+      541 tgagcgtcga tttttgtgat gctcgtcagg ggggcggagc ctatggaaaa acgccagcaa
+      601 cgcggccttt ttacggttcc tggccttttg ctggcctttt gctcacatgt tctttcctgc
+      661 gttatcccct gattctgtgg ataaccgtat taccgctagc caggaagagt ttgtagaaac
+      721 gcaaaaaggc catccgtcag gatggccttc tgcttagttt gatgcctggc agtttatggc
+      781 gggcgtcctg cccgccaccc tccgggccgt tgcttcacaa cgttcaaatc cgctcccggc
+      841 ggatttgtcc tactcaggag agcgttcacc gacaaacaac agataaaacg aaaggcccag
+      901 tcttccgact gagcctttcg ttttatttga tgcctggcag ttccctactc tcgcgttaac
+      961 gctagcatgg atctcgggcc cctacaggtc actaatacca tctaagtagt tgattcatag
+     1021 tgactggata tgttgtgttt tacagtatta tgtagtctgt tttttatgca aaatctaatt
+     1081 taatatattg atatttatat cattttacgt ttctcgttca acttttctat acaaagttgt
+     1141 taattaagga atagggggaa gctaggaaga aactcaaaac atcaagattt taaatacgct
+     1201 tcttggcctc cttgctataa ttatctggga taagcatgct gttttctgtc tgtccctaac
+     1261 atgccctgtg attatccgca aacaacacac ccaagggcag aactttgtta cttaaacacc
+     1321 atcctgtttg cttctttcct caaaacacct gccgtaccta gggcagccca aggctgcccc
+     1381 ctcggtcact ctgttcccgc cctcctctga ggagcttcaa gccaacaagg ccacactggt
+     1441 gtgtctcata agtgacttct acccgggagc cgtgacagtg gcctggaagg cagatagcag
+     1501 ccccgtcaag gcgggagtgg aaaccaccac accctccaaa caaagcaaca acaagtacgc
+     1561 ggccagcagc tatctgagcc tgacgcctga gcagtggaag tcccacagaa gctacagctg
+     1621 ccaggtcacg catgaaggga gcaccgtgga gaagacagtg gcccctacag aatgttcata
+     1681 gtctttcggt gaccgatcat aatcagccat accacatttg tagaggtttt acttgcttta
+     1741 aaaaacctcc cacacctccc cctgaacctg aaacataaaa tgaatgcaat tgttgttgtt
+     1801 aacttgttta ttgcagctta taatggttac aaataaagca atagcatcac aaatttcaca
+     1861 aataaagcat ttttttcact gcattctagt tgtggtttgt ccaaactcat caatgtatct
+     1921 tatcatgtct tcggggttga cattgattat tgactagtta ttaatagtaa tcaattacgg
+     1981 ggtcattagt tcatagccca tatatggagt tccgcgttac ataacttacg gtaaatggcc
+     2041 cgcctggctg accgcccaac gacccccgcc cattgacgtc aataatgacg tatgttccca
+     2101 tagtaacgcc aatagggact ttccattgac gtcaatgggt ggagtattta cggtaaactg
+     2161 cccacttggc agtacatcaa gtgtatcata tgccaagtcc gccccctatt gacgtcaatg
+     2221 acggtaaatg gcccgcctgg cattatgccc agtacatgac cttacgggac tttcctactt
+     2281 ggcagtacat ctacgtatta gtcatcgcta ttaccatggt gatgcggttt tggcagtaca
+     2341 ccaatgggcg tggatagcgg tttgactcac ggggatttcc aagtctccac cccattgacg
+     2401 tcaatgggag tttgttttgg caccaaaatc aacgggactt tccaaaatgt cgtaataacc
+     2461 ccgccccgtt gacgcaaatg ggcggtaggc gtgtacggtg ggaggtctat ataagcagag
+     2521 ctcgtttagt gaaccgtcag atcacgctca ccgtccttga cacgaagctt actgagcaca
+     2581 caggacctgc aggccaccat gcggttctct tgcctggctc tgttgcctgg tgttgccctg
+     2641 ctgctggctt ctgctagatt ggctgctgct caggctaggc aggtgaatag taaggcaact
+     2701 ttgtataata aagttgaacg agaaacgtaa aatgatataa atatcaatat attaaattag
+     2761 attttgcata aaaaacagac tacataatac tgtaaaacac aacatatcca gtcactatga
+     2821 atcaactact tagatggtat tagtgacctg tactgcagct ctggcccgtg tctcaaaatc
+     2881 tctgatgtta cattgcacaa gataaaaata tatcatcatg aacaataaaa ctgtctgctt
+     2941 acataaacag taatacaagg ggtgttatga gccatattca acgggaaacg tcgaggccgc
+     3001 gattaaattc caacatggat gctgatttat atgggtataa atgggctcgc gataatgtcg
+     3061 ggcaatcagg tgcgacaatc tatcgcttgt atgggaagcc cgatgcgcca gagttgtttc
+     3121 tgaaacatgg caaaggtagc gttgccaatg atgttacaga tgagatggtc agactaaact
+     3181 ggctgacgga atttatgcct cttccgacca tcaagcattt tatccgtact cctgatgatg
+     3241 catggttact caccactgcg atccccggaa aaacagcatt ccaggtatta gaagaatatc
+     3301 ctgattcagg tgaaaatatt gttgatgcgc tggcagtgtt cctgcgccgg ttgcattcga
+     3361 ttcctgtttg taattgtcct tttaacagcg atcgcgtatt tcgcctcgct caggcgcaat
+     3421 cacgaatgaa taacggtttg gttgatgcga gtgattttga tgacgagcgt aatggctggc
+     3481 ctgttgaaca agtctggaaa gaaatgcata aacttttgcc attctcaccg gattcagtcg
+     3541 tcactcatgg tgatttctca cttgataacc ttatttttga cgaggggaaa ttaataggtt
+     3601 gtattgatgt tggacgagtc ggaatcgcag accgatacca ggatcttgcc atcctatgga
+     3661 actgcctcgg tgagttttct ccttcattac agaaacggct ttttcaaaaa tatggtattg
+     3721 ataatcctga tatgaataaa ttgcagtttc atttgatgct cgatgagttt ttctaatcag
+     3781 aattggttaa ttggttgtaa cactggcaga gcattacgct gacttgacgg gacggcgcaa
+     3841 gctcatgacc aaaatccctt aacgtgagtt ttcgttccac tgagcgtcag accccgtaga
+     3901 aaagatcaaa ggatcttc
+//

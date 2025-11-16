@@ -1,0 +1,218 @@
+LOCUS       TU2_1_c3                3985 bp    DNA     circular SYN 03-SEP-2025
+DEFINITION  TU2_1_c3.
+ACCESSION   TU2_1_c3
+VERSION     TU2_1_c3
+KEYWORDS    .
+SOURCE      
+  ORGANISM  .
+            .
+COMMENT     Annotated with pLannotate v1.2.2
+FEATURES             Location/Qualifiers
+     CDS             3034..3843
+                     /note="pLannotate"
+                     /label="KanR"
+                     /database="snapgene"
+                     /identity="99.9"
+                     /match_length="100.0"
+                     /fragment="False"
+                     /other="CDS"
+                     /description="aminoglycoside phosphotransferase;
+                     aph(3')-Ia; confers resistance to kanamycin in bacteria or
+                     G418 (Geneticin®) in eukaryotes"
+     promoter        2320..2519
+                     /note="pLannotate"
+                     /label="CMV promoter"
+                     /database="snapgene"
+                     /identity="100.0"
+                     /match_length="100.0"
+                     /fragment="False"
+                     /other="promoter"
+                     /description="human cytomegalovirus (CMV) immediate early
+                     promoter"
+     rep_origin      1..589
+                     /note="pLannotate"
+                     /label="ori"
+                     /database="snapgene"
+                     /identity="99.8"
+                     /match_length="100.0"
+                     /fragment="False"
+                     /other="rep_origin"
+                     /description="high-copy-number ColE1/pMB1/pBR322/pUC origin
+                     of replication "
+     CDS             2599..2737
+                     /note="pLannotate"
+                     /label="IgH signal sequence"
+                     /database="snapgene"
+                     /identity="100.0"
+                     /match_length="100.0"
+                     /fragment="False"
+                     /other="CDS"
+                     /description="signal sequence from the mouse immunoglobulin
+                     heavy chain variable region"
+     protein_bind    2763..2886
+                     /note="pLannotate"
+                     /label="attR3"
+                     /database="snapgene"
+                     /identity="100.0"
+                     /match_length="100.0"
+                     /fragment="False"
+                     /other="protein_bind"
+                     /description="mutant version of attR; recombination site
+                     for the Gateway® LR reaction LR Clonase™"
+     polyA_signal    1801..1922
+                     /note="pLannotate"
+                     /label="SV40 poly(A) signal"
+                     /database="snapgene"
+                     /identity="100.0"
+                     /match_length="100.0"
+                     /fragment="False"
+                     /other="polyA_signal"
+                     /description="SV40 polyadenylation signal"
+     CDS             1361..1678
+                     /note="pLannotate"
+                     /label="IGLC2_HUMAN"
+                     /database="swissprot"
+                     /identity="100.0"
+                     /match_length="100.0"
+                     /fragment="False"
+                     /other="CDS"
+                     /description="Protein evidence at protein level: Swiss-Prot
+                     protein existence level 1. Constant region of
+                     immunoglobulin light chains. Immunoglobulins, also known as
+                     antibodies, are membrane-bound or secreted glycoproteins
+                     produced by B lymphocytes. In the recognition phase of
+                     humoral immunity, the membrane-bound immunoglobulins serve
+                     as receptors which, upon binding of a specific antigen,
+                     trigger the clonal expansion and differentiation of B
+                     lymphocytes into immunoglobulins-secreting plasma cells.
+                     Secreted immunoglobulins mediate the effector phase of
+                     humoral immunity, which results in the elimination of bound
+                     antigens (PubMed:20176268, PubMed:22158414). The antigen
+                     binding site is formed by the variable domain of one heavy
+                     chain, together with that of its associated light chain.
+                     Thus, each immunoglobulin has two antigen binding sites
+                     with remarkable affinity for a particular antigen. The
+                     variable domains are assembled by a process called V-(D)-J
+                     rearrangement and can then be subjected to somatic
+                     hypermutations which, after exposure to antigen and
+                     selection, allow affinity maturation for a particular
+                     antigen (PubMed:17576170, PubMed:20176268). From Homo
+                     sapiens (Human)."
+     enhancer        1939..2318
+                     /note="pLannotate"
+                     /label="CMV enhancer"
+                     /database="snapgene"
+                     /identity="99.5"
+                     /match_length="100.0"
+                     /fragment="False"
+                     /other="enhancer"
+                     /description="human cytomegalovirus immediate early
+                     enhancer"
+     terminator      883..926
+                     /note="pLannotate"
+                     /label="rrnB T1 terminator"
+                     /database="snapgene"
+                     /identity="100.0"
+                     /match_length="100.0"
+                     /fragment="False"
+                     /other="terminator"
+                     /description="Escherichia coli rrnB; transcription
+                     terminator T1 from the E. coli rrnB gene"
+     protein_bind    complement(1016..1139)
+                     /note="pLannotate"
+                     /label="attR4"
+                     /database="snapgene"
+                     /identity="100.0"
+                     /match_length="99.2"
+                     /fragment="False"
+                     /other="protein_bind"
+                     /description="mutant version of attR; recombination site
+                     for the Gateway® LR reaction LR Clonase™"
+     terminator      complement(724..751)
+                     /note="pLannotate"
+                     /label="rrnB T2 terminator"
+                     /database="snapgene"
+                     /identity="100.0"
+                     /match_length="100.0"
+                     /fragment="False"
+                     /other="terminator"
+                     /description="transcription terminator T2 from the E. coli
+                     rrnB gene"
+     CDS             1695..1778
+                     /note="pLannotate"
+                     /label="large T antigen (fragment)"
+                     /database="snapgene"
+                     /identity="100.0"
+                     /match_length="3.9"
+                     /fragment="True"
+                     /other="CDS"
+                     /description="large T antigen from SV40 (simian virus 40)"
+ORIGIN
+        1 ttgagatcct ttttttctgc gcgtaatctg ctgcttgcaa acaaaaaaac caccgctacc
+       61 agcggtggtt tgtttgccgg atcaagagct accaactctt tttccgaagg taactggctt
+      121 cagcagagcg cagataccaa atactgttct tctagtgtag ccgtagttag gccaccactt
+      181 caagaactct gtagcaccgc ctacatacct cgctctgcta atcctgttac cagtggctgc
+      241 tgccagtggc gataagtcgt gtcttaccgg gttggactca agacgatagt taccggataa
+      301 ggcgcagcgg tcgggctgaa cggggggttc gtgcacacag cccagcttgg agcgaacgac
+      361 ctacaccgaa ctgagatacc tacagcgtga gctatgagaa agcgccacgc ttcccgaagg
+      421 gagaaaggcg gacaggtatc cggtaagcgg cagggtcgga acaggagagc gcacgaggga
+      481 gcttccaggg ggaaacgcct ggtatcttta tagtcctgtc gggtttcgcc acctctgact
+      541 tgagcgtcga tttttgtgat gctcgtcagg ggggcggagc ctatggaaaa acgccagcaa
+      601 cgcggccttt ttacggttcc tggccttttg ctggcctttt gctcacatgt tctttcctgc
+      661 gttatcccct gattctgtgg ataaccgtat taccgctagc caggaagagt ttgtagaaac
+      721 gcaaaaaggc catccgtcag gatggccttc tgcttagttt gatgcctggc agtttatggc
+      781 gggcgtcctg cccgccaccc tccgggccgt tgcttcacaa cgttcaaatc cgctcccggc
+      841 ggatttgtcc tactcaggag agcgttcacc gacaaacaac agataaaacg aaaggcccag
+      901 tcttccgact gagcctttcg ttttatttga tgcctggcag ttccctactc tcgcgttaac
+      961 gctagcatgg atctcgggcc cctacaggtc actaatacca tctaagtagt tgattcatag
+     1021 tgactggata tgttgtgttt tacagtatta tgtagtctgt tttttatgca aaatctaatt
+     1081 taatatattg atatttatat cattttacgt ttctcgttca acttttctat acaaagttgt
+     1141 taattaagga atagggggaa gctaggaaga aactcaaaac atcaagattt taaatacgct
+     1201 tcttggcctc cttgctataa ttatctggga taagcatgct gttttctgtc tgtccctaac
+     1261 atgccctgtg attatccgca aacaacacac ccaagggcag aactttgtta cttaaacacc
+     1321 atcctgtttg cttctttcct caaaacacct gccgtaccta gggcagccca aggctgcccc
+     1381 ctcggtcact ctgttcccgc cctcctctga ggagcttcaa gccaacaagg ccacactggt
+     1441 gtgtctcata agtgacttct acccgggagc cgtgacagtg gcctggaagg cagatagcag
+     1501 ccccgtcaag gcgggagtgg aaaccaccac accctccaaa caaagcaaca acaagtacgc
+     1561 ggccagcagc tatctgagcc tgacgcctga gcagtggaag tcccacagaa gctacagctg
+     1621 ccaggtcacg catgaaggga gcaccgtgga gaagacagtg gcccctacag aatgttcata
+     1681 gtctttcggt gaccgatcat aatcagccat accacatttg tagaggtttt acttgcttta
+     1741 aaaaacctcc cacacctccc cctgaacctg aaacataaaa tgaatgcaat tgttgttgtt
+     1801 aacttgttta ttgcagctta taatggttac aaataaagca atagcatcac aaatttcaca
+     1861 aataaagcat ttttttcact gcattctagt tgtggtttgt ccaaactcat caatgtatct
+     1921 tatcatgtct tcggggttga cattgattat tgactagtta ttaatagtaa tcaattacgg
+     1981 ggtcattagt tcatagccca tatatggagt tccgcgttac ataacttacg gtaaatggcc
+     2041 cgcctggctg accgcccaac gacccccgcc cattgacgtc aataatgacg tatgttccca
+     2101 tagtaacgcc aatagggact ttccattgac gtcaatgggt ggagtattta cggtaaactg
+     2161 cccacttggc agtacatcaa gtgtatcata tgccaagtcc gccccctatt gacgtcaatg
+     2221 acggtaaatg gcccgcctgg cattatgccc agtacatgac cttacgggac tttcctactt
+     2281 ggcagtacat ctacgtatta gtcatcgcta ttaccatggt gatgcggttt tggcagtaca
+     2341 ccaatgggcg tggatagcgg tttgactcac ggggatttcc aagtctccac cccattgacg
+     2401 tcaatgggag tttgttttgg caccaaaatc aacgggactt tccaaaatgt cgtaataacc
+     2461 ccgccccgtt gacgcaaatg ggcggtaggc gtgtacggtg ggaggtctat ataagcagag
+     2521 ctcgtttagt gaaccgtcag atcacgctca ccgtccttga cacgaagctt actgagcaca
+     2581 caggacctgc aggccaccat gggatggagc tgtatcatcc tcttcttggt agcaacagct
+     2641 acaggtaagg ggctcacagt agcaggcttg aggtctggac atatatatgg gtgacaatga
+     2701 catccacttt gcctttctct ccacaggtgt ccactcccag gctaggcagg tgaatagtaa
+     2761 ggcaactttg tataataaag ttgaacgaga aacgtaaaat gatataaata tcaatatatt
+     2821 aaattagatt ttgcataaaa aacagactac ataatactgt aaaacacaac atatccagtc
+     2881 actatgaatc aactacttag atggtattag tgacctgtac tgcagctctg gcccgtgtct
+     2941 caaaatctct gatgttacat tgcacaagat aaaaatatat catcatgaac aataaaactg
+     3001 tctgcttaca taaacagtaa tacaaggggt gttatgagcc atattcaacg ggaaacgtcg
+     3061 aggccgcgat taaattccaa catggatgct gatttatatg ggtataaatg ggctcgcgat
+     3121 aatgtcgggc aatcaggtgc gacaatctat cgcttgtatg ggaagcccga tgcgccagag
+     3181 ttgtttctga aacatggcaa aggtagcgtt gccaatgatg ttacagatga gatggtcaga
+     3241 ctaaactggc tgacggaatt tatgcctctt ccgaccatca agcattttat ccgtactcct
+     3301 gatgatgcat ggttactcac cactgcgatc cccggaaaaa cagcattcca ggtattagaa
+     3361 gaatatcctg attcaggtga aaatattgtt gatgcgctgg cagtgttcct gcgccggttg
+     3421 cattcgattc ctgtttgtaa ttgtcctttt aacagcgatc gcgtatttcg cctcgctcag
+     3481 gcgcaatcac gaatgaataa cggtttggtt gatgcgagtg attttgatga cgagcgtaat
+     3541 ggctggcctg ttgaacaagt ctggaaagaa atgcataaac ttttgccatt ctcaccggat
+     3601 tcagtcgtca ctcatggtga tttctcactt gataacctta tttttgacga ggggaaatta
+     3661 ataggttgta ttgatgttgg acgagtcgga atcgcagacc gataccagga tcttgccatc
+     3721 ctatggaact gcctcggtga gttttctcct tcattacaga aacggctttt tcaaaaatat
+     3781 ggtattgata atcctgatat gaataaattg cagtttcatt tgatgctcga tgagtttttc
+     3841 taatcagaat tggttaattg gttgtaacac tggcagagca ttacgctgac ttgacgggac
+     3901 ggcgcaagct catgaccaaa atcccttaac gtgagttttc gttccactga gcgtcagacc
+     3961 ccgtagaaaa gatcaaagga tcttc
+//
